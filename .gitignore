@@ -1,0 +1,11 @@
+# Secrets et données de santé : jamais dans le dépôt
+.env
+data/
+__pycache__/
+*.db
+*.zip
+
+# Notes locales
+CLAUDE.md
+JOURNAL.md
+.claude/
