@@ -1,5 +1,9 @@
 # Coach
 
+> **In English:** personal running dashboard. It syncs a Garmin watch into SQLite and shows training plan, recovery and fitness trends in a web UI. Python standard library and vanilla JavaScript only. *The screenshot below uses made-up data.*
+
+![Coach home page](docs/home.jpg)
+
 Tableau de bord personnel d'entraînement à la course à pied : il synchronise les données d'une montre Garmin dans une base SQLite, et les affiche dans une interface web (séance du jour, plan, récupération, évolution des temps estimés).
 
 Python (bibliothèque standard seulement), HTML, CSS et JavaScript sans dépendance ni étape de compilation.
